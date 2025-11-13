@@ -1,0 +1,127 @@
+/* --- About.css --- */
+.about-section {
+    padding: 20px 20px 40px 20px; 
+    background-color: #1a1a1a; 
+    color: white;
+}
+
+/* Max-Width Container (Aapki requirement 1000px/1100px) */
+.about-container {
+    max-width: 1100px; 
+    margin: 0 auto;
+    /* Agar header jitni padding chahiye to top se deni padegi */
+}
+
+/* Section Header Styles */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.section-tagline {
+    font-size: 1.2rem;
+    color: #007bff; /* Blue highlight */
+    font-weight: 500;
+}
+
+/* Two-Column Layout (Desktop) */
+.about-content-wrapper {
+    display: flex;
+    gap: 40px;
+    /* align-items: flex-start; Items ko top se shuru karein */
+    padding-top: -20px;
+}
+
+/* Left Column: Text */
+.about-text-container {
+    flex: 3; /* Zyada space lega (e.g., 60%) */
+    /* text-align: left; */
+}
+
+.about-name {
+    font-size: 1.8rem;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.about-bio-para {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: #cccccc;
+}
+
+/* Skill Tags Styles (from image_84d8bc.png) */
+.tech-heading {
+    font-size: 1.3rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tag {
+    background-color: #333;
+    color: #007bff;
+    padding: 8px 15px;
+    border-radius: 20px; /* Pill shape */
+    font-size: 0.9rem;
+    border: 1px solid #007bff;
+}
+
+/* Right Column: Image */
+.about-image-container {
+    flex: 2; /* Kam space lega (e.g., 40%) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 100%; /* Column ki poori width le */
+    max-width: 350px; /* Maximum size control */
+    height: auto;
+    border-radius: 10px; /* Optional: Rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 3px solid #333; /* Photo border */
+}
+
+/* --- Responsive Layout (Mobile/Tablet) --- */
+@media (max-width: 900px) {
+    .about-content-wrapper {
+        flex-direction: column; /* Stack columns */
+        text-align: left; /* Text ko left align rakha */
+        gap: 30px;
+    }
+    
+    .about-image-container {
+        order: -1; /* Image ko top par dikhane ke liye */
+    }
+    
+    .profile-photo {
+        max-width: 300px; 
+        align-items: center;
+        margin-top: -30px;
+    }
+
+    .section-header {
+        text-align: center;
+    }
+
+    .about-name {
+        text-align: center;
+    }
+}

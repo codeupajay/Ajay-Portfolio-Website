@@ -1,0 +1,140 @@
+/* Hero Section Container Styling */
+.hero-section {
+    display: flex;
+    justify-content: center; /* Horizontally center */
+    align-items: center; /* Vertically center */
+    text-align: center; /* Text ko center karega */
+    min-height: 80vh; /* Minimum height set ki taaki screen par dikhe */
+    position: relative; /* Background circles ke liye zaroori */
+    overflow: hidden; /* Circles ko section se bahar jaane se rokega */
+    padding: 50px 20px 0px 20px;
+    background-color: #1a1a1a; /* Dark background de diya */
+    color: white;
+}
+
+/* Content Wrapper Styling */
+.hero-content {
+    align-items: center;
+    max-width: 1000px;
+    z-index: 10; /* Content ko background circles se upar rakhega */
+    position: relative;
+}
+
+/* Text Element Styling */
+.hero-greeting {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #b3b3b3;
+}
+
+.hero-name {
+    font-size: 3.5rem; /* Bada naam */
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    /* margin-bottom: 40px; */
+    color: #cccccc;
+}
+
+/* Action Buttons Styling */
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.home-btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.primary-btn {
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.primary-btn:hover{
+    background-color: rgba(0, 123, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.cv-btn {
+    background-color: #007bff; /* Blue */
+    color: white;
+    border: 2px solid #007bff;
+}
+
+.cv-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.getintouch-btn{
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.getintouch-btn:hover {
+    background-color: rgba(0, 123, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* --- BACKGROUND CIRCLES STYLING --- */
+.bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px); /* Soft focus ke liye */
+    opacity: 1;
+    z-index: 1; /* Content ke peeche rakhega */
+}
+
+/* Circle 1: Top-Left Area */
+.circle-1 {
+    width: 300px;
+    height: 300px;
+    top: 5%;
+    left: 10%;
+    background: radial-gradient(circle, rgba(170, 102, 209, 0.8) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+/* Circle 2: Bottom-Right Area */
+.circle-2 {
+    width: 400px;
+    height: 400px;
+    bottom: 10%;
+    right: 5%;
+    background: radial-gradient(circle, rgba(0, 200, 255, 0.8) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+/* --- Media Query for Mobile --- */
+@media (max-width: 600px) {
+    .hero-name {
+        font-size: 2.5rem;
+    }
+    /* .hero-actions {
+        flex-direction: column; /* Buttons ko stack karein */
+    /* } */ 
+    .circle-1, .circle-2 {
+        filter: blur(50px); /* Mobile mein blur kam kar sakte hain */
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px){
+    .hero-section{
+        min-height: 100vh; 
+    }
+}

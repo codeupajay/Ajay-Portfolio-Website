@@ -1,0 +1,23 @@
+/* --- Footer.css --- */
+.portfolio-footer {
+    padding: 25px 20px;
+    background-color: black; /* Very dark background */
+    color: #aaaaaa; /* Light grey text */
+    text-align: center;
+    border-top: 1px solid #222222;
+    font-size: 1rem;
+}
+
+.footer-text {
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Unique Style for Name */
+.unique-name {
+    /* Name ko blue color aur thoda bold kiya */
+    color: #007bff; /* Accent Blue */
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-left: 5px;
+}
