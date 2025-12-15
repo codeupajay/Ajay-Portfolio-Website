@@ -11,7 +11,8 @@ const Experience = () => {
         </div>
         
         <div className="experience-timeline">
-          <div className="experience-item">
+
+          {/* <div className="experience-item">
             <div className="experience-marker">
               <div className="marker-dot"></div>
               <div className="marker-line"></div>
@@ -39,7 +40,7 @@ const Experience = () => {
                 <span className="tech-tag">SpringBoot</span>
               </div>
             </div>
-          </div>
+          </div> */}
     
           <div className="experience-item">
             <div className="experience-marker">
@@ -50,7 +51,7 @@ const Experience = () => {
               <div className="experience-header">
                 <h3 className="job-title">Frontend Developer</h3>
                 <span className="company-name">Anantixia LLP</span>
-                <span className="duration">Jan 2025 - Oct 2025</span>
+                <span className="duration">Jun 2025 - Present</span>
               </div>
               <p className="job-description">
                 "Previously served as a dedicated **Frontend Web Developer**, 
@@ -81,7 +82,7 @@ const Experience = () => {
               <div className="experience-header">
                 <h3 className="job-title">Frontend Developer - Intern</h3>
                 <span className="company-name">Beangate IT Solution Pvt Ltd</span>
-                <span className="duration">July 2024 - Dec 2024</span>
+                <span className="duration">May 2024 - Dec 2024</span>
               </div>
               <p className="job-description">
                 Collaborated with a team of developers to build and test features for a React-based web app.
